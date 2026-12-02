@@ -354,7 +354,7 @@
   {
     "nombre": "Aquarius 1,5L",
     "descripcion": "Agua saborizada, consultar sabores disponibles.",
-    "precio": 3800,
+    "precio": 3600,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771268012/m12eivsdr9wrytaf1yw4.webp",
     "destacado": false
@@ -397,7 +397,7 @@
   {
     "nombre": "Coca Cola 220ml",
     "descripcion": "Lata de coca cola de 220ml",
-    "precio": 1700,
+    "precio": 1600,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1779198910/a87iccm8hvdhzbnhlvbt.webp",
     "destacado": false,
@@ -423,7 +423,7 @@
   {
     "nombre": "Coca Cola de vidrio 1,5L",
     "descripcion": "Coca Cola de vidrio",
-    "precio": 5500,
+    "precio": 4800,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771482886/hwrd5kuesxkyhhiaauia.webp",
     "destacado": false
