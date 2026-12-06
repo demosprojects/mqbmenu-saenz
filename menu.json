@@ -1,26 +1,13 @@
 [
   
   {
-    "nombre": "Bangkok Simple",
-    "descripcion": "Pan, mayonesa, carne, mostaza, cheddar y cebolla salteada",
-    "precio": 10500,
-    "categoria": "Burgers",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1786406275/n1mpfbk7quy5ghbsioxs.webp",
-    "destacado": false,
-    "disponible": true
-  
-  },
-
-
-
-  {
     "nombre": "American simple",
     "descripcion": "Pan, mayonesa, carne, cheddar, cebolla caramelizada, bacon, lechuga",
     "precio": 10500,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375253/u676h7nh4dzokypxengm.webp",
     "destacado": false,
-      "sumaPuntos": false
+      "disponible": true
    
   },
   {
@@ -30,18 +17,18 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375253/u676h7nh4dzokypxengm.webp",
     "destacado": false,
-      "sumaPuntos": false
+      "disponible": true
+  
   },
+ 
   {
-    "nombre": "Boom",
-    "descripcion": "Pan, mayonesa, colchón de papas fritas, carne rellena de muzza, cheddar, huevo",
-    "precio": 12500,
+    "nombre": "Bangkok Simple",
+    "descripcion": "Pan, mayonesa, carne, mostaza, cheddar y cebolla salteada",
+    "precio": 10500,
     "categoria": "Burgers",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1779414526/zm076qsfzpiaug5grbez.webp",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1786406275/n1mpfbk7quy5ghbsioxs.webp",
     "destacado": false,
-    "disponible": true,
-      "sumaPuntos": false
-   
+    "disponible": true
   },
   {
     "nombre": "Bangkok Doble",
@@ -51,7 +38,6 @@
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1786406275/n1mpfbk7quy5ghbsioxs.webp",
     "destacado": false,
     "disponible": true
-    
   },
   {
     "nombre": "Berlín simple",
@@ -60,8 +46,8 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375445/nvantenumshyeqd2b4um.webp",
     "destacado": false,
-    "sumaPuntos": false
- 
+      "disponible": true
+  
   },
   {
     "nombre": "Berlín doble",
@@ -70,7 +56,8 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375445/nvantenumshyeqd2b4um.webp",
     "destacado": false,
-    "sumaPuntos": false
+      "disponible": true
+    
   },
   {
     "nombre": "Blue simple",
@@ -79,8 +66,7 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1772409294/v87b4kjgyhqdhdrnz0dx.webp",
     "destacado": false,
-    "disponible": true,
-    "sumaPuntos": false
+    "disponible": true
 
   },
   {
@@ -90,11 +76,19 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1772409351/whicmrbilcfqzstu2hqn.webp",
     "destacado": false,
-    "disponible": true,
-    "sumaPuntos": false
-  
+    "disponible": true
+   
   },
-  
+  {
+    "nombre": "Boom",
+    "descripcion": "Pan, mayonesa, colchón de papas fritas, carne rellena de muzza, cheddar, huevo",
+    "precio": 12500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1779414526/zm076qsfzpiaug5grbez.webp",
+    "destacado": false,
+    "disponible": true
+ 
+  },
   {
     "nombre": "Cheese simple",
     "descripcion": "Pan, mayonesa, carne, cheddar.",
@@ -102,8 +96,8 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375692/brqisevanmuk6epxxvqc.webp",
     "destacado": false,
-    "sumaPuntos": false
-   
+      "disponible": true
+  
   },
   {
     "nombre": "Cheese doble",
@@ -112,10 +106,11 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375692/brqisevanmuk6epxxvqc.webp",
     "destacado": false,
-    "sumaPuntos": false
-   
-  },
+      "disponible": true
   
+  },
+
+ 
   {
     "nombre": "Clasica simple",
     "descripcion": "Pan, mayonesa, lechuga, tomate, carne, cheddar.",
@@ -123,8 +118,7 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375378/rzm2mvsvlpygjxrahg5y.webp",
     "destacado": false,
-    "sumaPuntos": false
-   
+     "disponible": true
   },
   {
     "nombre": "Clasica doble",
@@ -133,10 +127,41 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375378/rzm2mvsvlpygjxrahg5y.webp",
     "destacado": false,
-    "sumaPuntos": false
-   
+    "disponible": true
+  },
+
+  {
+    "nombre": "Criolla Simple",
+    "descripcion": "Pan, mayonesa, lechuga, tomate, carne, mozzarella, huevo, Salsa Criolla",
+    "precio": 10500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1782438390/r504unwlnauw1vmhpnlc.webp",
+    "destacado": false,
+    "disponible": false
+
+  },
+  {
+    "nombre": "Criolla Doble",
+    "descripcion": "Pan, mayonesa, lechuga, tomate, doble carne, mozzarella, huevo, Salsa Criolla",
+    "precio": 12500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/w_600,q_auto,f_auto/v1782438390/r504unwlnauw1vmhpnlc.webp",
+    "destacado": false,
+    "disponible": false
   },
   
+
+  {
+    "nombre": "La 10 doble",
+    "descripcion": "Pan, Mayonesa, Doble carne, cheddar x4, bacon x2 y huevo",
+    "precio": 12500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792794139/v4fau0m9ylruxpl187hz.webp",
+    "destacado": false,
+    "disponible": true
+  },
+
+
   {
     "nombre": "Yankee doble",
     "descripcion": "Pan, mayonesa, doble carne, doble cheddar, bacon.",
@@ -144,9 +169,9 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375550/dnscdxhybleudjhrlyvp.webp",
     "destacado": false,
-    "sumaPuntos": false
-  
+    "disponible": true
   },
+  
   {
     "nombre": "Yankee triple",
     "descripcion": "Pan, mayonesa, triple carne, doble cheddar, bacon.",
@@ -154,22 +179,35 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375550/dnscdxhybleudjhrlyvp.webp",
     "destacado": false,
-    "sumaPuntos": false
-    
+    "disponible": true
   },
-
-    {
-    "nombre": "La 10 doble",
-    "descripcion": "Pan, Mayonesa, Doble carne, cheddar x4, bacon x2 y huevo",
-    "precio": 12500,
-    "categoria": "Burgers",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792794139/v4fau0m9ylruxpl187hz.webp",
+  {
+    "nombre": "Balde de Minis",
+    "descripcion": "Balde de 8 mini burgers de pan, carne y chedar, papas fritas y un toping de aderezo.",
+    "precio": 32900,
+    "categoria": "Para compartir",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792796356/ugbfwfqwj3dn1ynjjkpa.webp",
     "destacado": false,
-    "sumaPuntos": false
-   
+    "disponible": true
   },
-
+  {
+    "nombre": "Miniburgers",
+    "descripcion": "Miniburgers, papa y aderezos (mayonesa y ketchup)",
+    "precio": 29900,
+    "categoria": "Para compartir",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771212698/q2gcsdytm9uu3akerwuf.webp",
+    "destacado": false
+  },
  
+ 
+  {
+    "nombre": "Pollo frito 12 piezas",
+    "descripcion": "Doce piezas de pollo frito, un toping de mayonesa, un toping de ketchup y papas.",
+    "precio": 34000,
+    "categoria": "Para compartir",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771976003/tosl2skyxt3rpuyaa1ux.webp",
+    "destacado": false
+  },
   {
     "nombre": "Pollo frito 3 piezas",
     "descripcion": "Tres piezas de pollo frito, un toping de mayonesa y papas.",
@@ -199,7 +237,7 @@
     "descripcion": "Papas, cheddar, salchicha, salsa jalapeño, nachos y ketchup",
     "precio": 11500,
     "categoria": "Papas",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1786408231/v7vzpxakp1fwlyvimed7.webp",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796515454/fzrit5fhabiyq5dfizou.webp",
     "destacado": false,
     "disponible": true
   },
@@ -222,7 +260,7 @@
   {
     "nombre": "Papas cheddar y verdeo",
     "descripcion": "Papas con cheddar y verdeo",
-    "precio": 10500,
+    "precio": 10000,
     "categoria": "Papas",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771208945/b3pcue9nk9h7qsbphlxx.webp",
     "destacado": false
@@ -244,22 +282,22 @@
     "destacado": false
   },
   {
-    "nombre": "Papas parmesano",
+    "nombre": "Papas parmesano y verdeo",
     "descripcion": "Papas, verdeo y parmesano",
-    "precio": 10500,
+    "precio": 11500,
     "categoria": "Papas",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1786408175/x2ex2gqzhhx0innlct3d.webp",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796521962/skjjef3qaa26jgs15n4c.webp",
     "destacado": false,
-    "disponible": false
+    "disponible": true
   },
   {
     "nombre": "Salchipapa",
     "descripcion": "Papas, doble cheddar, salchichas y verdeo",
-    "precio": 9500,
+    "precio": 10500,
     "categoria": "Papas",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1786408143/bpgmwrwagcjqowys0v6s.webp",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796515559/aruwbejpbiggoohw0lck.webp",
     "destacado": false,
-    "disponible": false
+    "disponible": true
   },
   {
     "nombre": "Sobre de papas",
@@ -270,7 +308,7 @@
     "destacado": false,
     "disponible": true
   },
-  {
+   {
     "nombre": "Sobre de nuggets",
     "descripcion": "Sobre de nuggets",
     "precio": 2500,
@@ -279,9 +317,17 @@
     "destacado": false,
     "disponible": true
   },
-
+    {
+    "nombre": "Sobre de boniato",
+    "descripcion": "Sobre de boniato",
+    "precio": 2500,
+    "categoria": "Papas",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796518261/frkbun1br4x4dwcflkdl.webp",
+    "destacado": false,
+    "disponible": true
+  },
   {
-    "nombre": "Burger con papas y lata de Coca Cola",
+    "nombre": "burger con papas y lata de Coca Cola",
     "descripcion": "Burger, sobre de papas y lata de Coca Cola",
     "precio": 8500,
     "categoria": "Kids",
@@ -289,68 +335,68 @@
     "destacado": false
   },
   {
-    "nombre": "Cajita Toy Story",
-    "descripcion": "Mini hamburguesa, sobre de papas, lata de Coca 220ml, libro para colorear ",
-    "precio": 14500,
-    "categoria": "Kids",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031721/ad0rpe6y5y4vueq8uwx8.webp",
-    "destacado": false,
-    "disponible": true
-  },
-  {
-    "nombre": "Cajita Spiderman",
-    "descripcion": "Mini hamburguesa, sobre de papas, lata de Coca 220ml, libro para colorear ",
-    "precio": 14500,
-    "categoria": "Kids",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031762/crmny5tztxdn8d2b9uio.webp",
-    "destacado": false,
-    "disponible": true
-  },
-  {
-    "nombre": "Cajita Paw Patrol - Dinosaurios",
-    "descripcion": "Mini hamburguesa, sobre de papas, lata de Coca 220ml, libro para colorear ",
-    "precio": 14500,
-    "categoria": "Kids",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031802/fvybxgemfmzpwfmiahxy.webp",
-    "destacado": false,
-    "disponible": true
-  },
-  {
-    "nombre": "Cajita Paw Patrol",
-    "descripcion": "Mini hamburguesa, sobre de papas, lata de Coca 220ml, libro para colorear ",
-    "precio": 14500,
-    "categoria": "Kids",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031876/ilc8xiqcfdukgxn163zr.webp",
-    "destacado": false,
-    "disponible": true
-  },
- {
     "nombre": "Cajita Minions",
-    "descripcion": "Mini hamburguesa, sobre de papas, lata de Coca 220ml, libro para colorear ",
+    "descripcion": "Mini cheese, sobre de papas, lata de Coca 220ml, libro para colorear",
     "precio": 14500,
     "categoria": "Kids",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031906/ez6xlqqv1wgzm4nrvowu.webp",
     "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Cajita Paw Patrol",
+    "descripcion": "Mini cheese, sobre de papas, lata de Coca 220ml, libro para colorear ",
+    "precio": 14500,
+    "categoria": "Kids",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031876/ilc8xiqcfdukgxn163zr.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Cajita Paw Patrol - Dinosaurios",
+    "descripcion": "Mini cheese, sobre de papas, lata de Coca 220ml, libro para colorear ",
+    "precio": 14500,
+    "categoria": "Kids",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031802/fvybxgemfmzpwfmiahxy.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Cajita Spiderman",
+    "descripcion": "Mini cheese, sobre de papas, lata de Coca 220ml, libro para colorear ",
+    "precio": 14500,
+    "categoria": "Kids",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031762/crmny5tztxdn8d2b9uio.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Cajita Toy Story",
+    "descripcion": "Mini cheese, sobre de papas, lata de Coca 220ml, libro para colorear ",
+    "precio": 14500,
+    "categoria": "Kids",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792031721/ad0rpe6y5y4vueq8uwx8.webp",
+    "destacado": false,
+    "disponible": false
+  },
+   {
+    "nombre": "Agua mineral 1,65l",
+    "descripcion": "Agua mineral de 1,65L",
+    "precio": 3500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796519432/ux1jfz7o4okh08xjvjff.webp",
+    "destacado": false,
     "disponible": true
   },
-
   {
     "nombre": "Agua mineral 600ml",
     "descripcion": "Agua mineral de 600ml",
-    "precio": 1300,
+    "precio": 1700,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771630365/n5v88kclovxlcf0iyspx.webp",
     "destacado": false
   },
-  {
-    "nombre": "Agua mineral Benedictino 600ml",
-    "descripcion": "Agua mineral.",
-    "precio": 1700,
-    "categoria": "Sin alcohol",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1778207178/gpvnvk5jpasdg4isz6so.webp",
-    "destacado": false,
-    "disponible": false
-  },
+ 
   {
     "nombre": "Aquarius 1,5L",
     "descripcion": "Agua saborizada, consultar sabores disponibles.",
@@ -371,11 +417,20 @@
   {
     "nombre": "Cepita durazno 1,5cc",
     "descripcion": "Cepita sabor durazno",
-    "precio": 4000,
+    "precio": 5000,
     "categoria": "Sin alcohol",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771270969/coylziwnodpqoqksk6jr.webp",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796519971/n0rcbxl4lw31tniddsjn.webp",
     "destacado": false,
-    "disponible": false
+    "disponible": true
+  },
+   {
+    "nombre": "Cepita naranja 1,5cc",
+    "descripcion": "Cepita sabor naranja",
+    "precio": 5000,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796520088/cwcicg3jgtii4bicpyln.webp",
+    "destacado": false,
+    "disponible": true
   },
   {
     "nombre": "Cepita durazno 300cc",
@@ -386,13 +441,21 @@
     "destacado": false
   },
   {
+    "nombre": "Coca Cola 1,5L",
+    "descripcion": "Coca Cola de 1,5L ",
+    "precio": 5500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771482785/iqdtpetk1tc4jvzmlxt5.webp",
+    "destacado": false
+  },
+  {
     "nombre": "Coca Cola 2,25L",
     "descripcion": "Coca Cola 2,25L",
     "precio": 6200,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1789173479/mfuqnwe592bf7wpqtvak.webp",
     "destacado": false,
-    "disponible": true
+    "disponible": false
   },
   {
     "nombre": "Coca Cola 220ml",
@@ -406,7 +469,7 @@
   {
     "nombre": "Coca Cola 354ml",
     "descripcion": "Coca Cola de 354ml",
-    "precio": 2500,
+    "precio": 2800,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771483283/qtmcfxajs9htuoye5ub9.webp",
     "destacado": false
@@ -414,7 +477,7 @@
   {
     "nombre": "Coca Cola 375 Pet",
     "descripcion": "Coca Cola Pet ",
-    "precio": 1750,
+    "precio": 2100,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771271175/za51bnfezvgdy55fgnlf.webp",
     "destacado": false,
@@ -431,7 +494,7 @@
   {
     "nombre": "Coca Cola de vidrio 1L",
     "descripcion": "Coca Cola de vidrio",
-    "precio": 4500,
+    "precio": 4000,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771482988/qgea8b1z9fcxaitestrn.webp",
     "destacado": false
@@ -445,7 +508,66 @@
     "destacado": false,
     "disponible": true
   },
- 
+  {
+    "nombre": "Coca Cola de vidrio Zero 350cc",
+    "descripcion": "Coca Cola de vidrio de 350cc",
+    "precio": 1300,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1772072342/oolne6mwh0ovmjb5qamo.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Fanta 1,5L",
+    "descripcion": "Fanta de 1,5L",
+    "precio": 5000,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771483550/fscwuc82do5op74uzuvb.webp",
+    "destacado": false
+  },
+  {
+    "nombre": "Fanta de manzana 2.5L",
+    "descripcion": "Fanta de manzana 2.5L",
+    "precio": 4000,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1780879146/ywneyvidklhzrgqix7vh.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Fanta de vidrio 1L",
+    "descripcion": "Fanta de vidrio",
+    "precio": 4600,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771483420/tgwn7vv5cgirhpbq64sf.webp",
+    "destacado": false,
+    "disponible": false
+  },
+
+    {
+    "nombre": "Fanta de vidrio 1,5L",
+    "descripcion": "Fanta de vidrio",
+    "precio": 5500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796516313/ru2b1cwru1am82xyxttl.webp",
+    "destacado": false
+  },
+    {
+    "nombre": "Fanta de 220ml",
+    "descripcion": "Lata de fanta de 220ml",
+    "precio": 1600,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796516426/gwc9o3plyqqtfalinjff.webp",
+    "destacado": false
+  },
+  {
+    "nombre": "Fanta de vidrio de 350ml",
+    "descripcion": "Fanta de vidrio de 350ml",
+    "precio": 2500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796520876/k20riyn1pkfsb3tgaazc.webp",
+    "destacado": false
+  },
   {
     "nombre": "Levite 1,5L",
     "descripcion": "Agua saborizada, consultar sabores disponibles.",
@@ -454,13 +576,84 @@
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771270745/kdfg7v1iqwypubcwnasl.webp",
     "destacado": false
   },
- 
+  {
+    "nombre": "Levite 2,5L",
+    "descripcion": "Agua saborizada, sabores disponibles: Naranja, pera, etc",
+    "precio": 3000,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771270847/f9hdlc8djkpstjdp0scd.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Monster",
+    "descripcion": "Bebida energética, consultar sabores disponibles. ",
+    "precio": 4200,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771271523/meutgnv9rqbujqcruwqp.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Red Bull 250cc",
+    "descripcion": "Bebida energética.",
+    "precio": 3300,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771271621/kuuhiotfv5ieheoo7loy.webp",
+    "destacado": false,
+    "disponible": false
+  },
+    {
+    "nombre": "Sprite 1,5L",
+    "descripcion": "Sprite 1,5L",
+    "precio": 5500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1789173897/xikpfkruqbjobimkb7fn.webp",
+    "destacado": false,
+    "disponible": true
+  },
+  {
+    "nombre": "Sprite de vidrio 1,5L",
+    "descripcion": "Sprite de vidrio de 1,5L",
+    "precio": 5500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796516800/n12baktm971toz36gkx3.webp",
+    "destacado": false,
+    "disponible": false
+  },
+ {
+    "nombre": "Sprite lata de 220ml",
+    "descripcion": "Lata de sprite de 220ml",
+    "precio": 1700,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796521258/bcv0kqcjwi1bmvycmco5.webp",
+    "destacado": false,
+    "disponible": true
+  },
+
+  {
+    "nombre": "Sprite 370",
+    "descripcion": "Sprite de 370cc",
+    "precio": 2000,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771716433/ynubpzmzgydhuo5gsaee.webp",
+    "destacado": false,
+    "disponible": false
+  },
   {
     "nombre": "Sprite de vidrio 1L",
     "descripcion": "Sprite de vidrio 1L",
-    "precio": 4500,
+    "precio": 3700,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771483823/xknsfswibpbic9zl3ipr.webp",
+    "destacado": false
+  },
+    {
+    "nombre": "Sprite de vidrio 350ml",
+    "descripcion": "Sprite de vidrio de 350ml",
+    "precio": 2500,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796521456/p45lzany2esk89auqvzm.webp",
     "destacado": false
   },
   {
@@ -469,9 +662,18 @@
     "precio": 2500,
     "categoria": "Sin alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771483906/unjjna3wmjjd28exwcdi.webp",
-    "destacado": false
+    "destacado": false,
+    "disponible": false
   },
-
+  {
+    "nombre": "Sprite retornable 2L",
+    "descripcion": "Sprite retornable",
+    "precio": 3300,
+    "categoria": "Sin alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771483994/f2x9yn0kbxgv0vgqlm8p.webp",
+    "destacado": false,
+    "disponible": false
+  },
   {
     "nombre": "Amstel 1L Vidrio",
     "descripcion": "Cerveza de vidrio de 1 Litro",
@@ -481,8 +683,42 @@
     "destacado": false,
     "disponible": true
   },
-
-
+  {
+    "nombre": "Amstel 473cc",
+    "descripcion": "Cerveza en lata de 473cc",
+    "precio": 2800,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771267519/b3mzfczwn3ajlwh6tnoa.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Amstel 710cc",
+    "descripcion": "Cerveza en lata de 710cc",
+    "precio": 4000,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771480611/lbllnp2idzlrzclylj00.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Colon Blanco dulce",
+    "descripcion": "Vino blanco dulce",
+    "precio": 8000,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1780878765/hbkopgjiug8gfnn67msf.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Colon Tinto dulce",
+    "descripcion": "Vino tinto dulce",
+    "precio": 8000,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1780878718/h7ojkhpuuxtldylevzyd.webp",
+    "destacado": false,
+    "disponible": false
+  },
   {
     "nombre": "Estrella Galicia 473ml",
     "descripcion": "Cerveza en lata de 473ml",
@@ -492,14 +728,14 @@
     "destacado": false,
     "disponible": true
   },
- {
-    "nombre": "Vaso de fernet 750cc",
-    "descripcion": "Vaso de fernet con vaso de regalo.",
-    "precio": 9500,
+  {
+    "nombre": "Fernet de 50ml con hielo",
+    "descripcion": "Se compra por separado la Coca Cola.",
+    "precio": 7000,
     "categoria": "Con alcohol",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1781406805/hwg0o5sqclshobhjmamu.webp",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771269748/agddqiirlk7rnhgxpya6.webp",
     "destacado": false,
-    "disponible": true
+    "disponible": false
   },
   {
     "nombre": "Heineken 1L",
@@ -539,7 +775,8 @@
     "precio": 3300,
     "categoria": "Con alcohol",
     "imagen": "https://carrefourar.vtexassets.com/arquivos/ids/682611-800-450?v=638884402624270000&width=800&height=450&aspect=true",
-    "destacado": false
+    "destacado": false,
+    "disponible": false
   },
   {
     "nombre": "Imperial golden 1L",
@@ -600,7 +837,7 @@
   {
     "nombre": "Miller 710cc",
     "descripcion": "Cerveza en lata de 710cc",
-    "precio": 6000,
+    "precio": 6500,
     "categoria": "Con alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771481578/cryr77hifcabmjpzrge3.webp",
     "destacado": false
@@ -611,9 +848,18 @@
     "precio": 3600,
     "categoria": "Con alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771481856/odd4pelricsjjay6qcop.webp",
-    "destacado": false
+    "destacado": false,
+    "disponible": false
   },
-
+  {
+    "nombre": "Pampa honey 473cc",
+    "descripcion": "Cerveza en lata de 473cc",
+    "precio": 3600,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1772071934/uas7kkcvyvrv7ocet3ju.webp",
+    "destacado": false,
+    "disponible": false
+  },
   {
     "nombre": "Santa Fé 473cc",
     "descripcion": "Cerveza en lata de 473cc",
@@ -621,7 +867,7 @@
     "categoria": "Con alcohol",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771482324/rhn02nwsjcs22hsriuez.webp",
     "destacado": false,
-    "disponible": true
+    "disponible": false
   },
   {
     "nombre": "Schneider 1L",
@@ -648,8 +894,24 @@
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771482169/iml2xymat7e4kf5iqumk.webp",
     "destacado": false
   },
-  
-
+  {
+    "nombre": "Schneider REMIX Limón",
+    "descripcion": "Cerveza en lata de 473ml",
+    "precio": 2500,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796517309/jux96czoubjohslvnvk3.webp",
+    "destacado": false,
+    "disponible": false
+  },
+  {
+    "nombre": "Vaso de fernet 750cc",
+    "descripcion": "Vaso de fernet con vaso de regalo.",
+    "precio": 9500,
+    "categoria": "Con alcohol",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1781406805/hwg0o5sqclshobhjmamu.webp",
+    "destacado": false,
+    "disponible": true
+  },
   {
     "nombre": "Bacon",
     "descripcion": "Agregar más bacon. Imagen ilustrativa.",
@@ -688,6 +950,14 @@
     "precio": 700,
     "categoria": "Agregados",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771522598/ffpfg4q5sjbyksuvwees.webp",
+    "destacado": false
+  },
+  {
+    "nombre": "Mostaza",
+    "descripcion": "Agregar extra de mostaza. Imagen ilustrativa.",
+    "precio": 700,
+    "categoria": "Agregados",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796522216/lchrz1abv26yruaypfcl.webp",
     "destacado": false
   },
   {
