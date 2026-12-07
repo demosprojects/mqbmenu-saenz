@@ -1,24 +1,58 @@
 [
+   {
+    "nombre": "Hamburguesas con pileta de crema",
+    "descripcion": "Pan, doble carne, doble cheddar, lechuga, tomate, pileta de crema y papas fritas",
+    "precio": 15500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796664079/cnd0r6ix9hacqflbj5gz.webp",
+    "destacado": false,
+    "disponible": true,
+     "badge_nuevo": "¡probalo hoy!"
+  },
   
+ {
+    "nombre": "Hamburguesas con pileta de cheddar",
+    "descripcion": "Pan, doble carne, doble cheddar, pileta de cheddar, papas fritas y lluvia de bacon",
+    "precio": 15500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796666057/xlyosdrejgb8slbkgqf2.webp",
+    "destacado": false,
+    "disponible": true,
+       "badge_nuevo": "¡probalo hoy!"
+  },
+  {
+    "nombre": "Nueva Clasica simple",
+    "descripcion": "Pan, salsa ranch, tomate, lechuga cheddar x2, carne, pepinos",
+    "precio": 10500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796664695/hdsjxwggtrhikw6eldao.webp",
+    "destacado": false,
+       "badge_nuevo": "¡probalo hoy!"
+  },
+  {
+    "nombre": "Nueva Clasica doble",
+    "descripcion": "Pan, salsa ranch, tomate, lechuga cheddar x2, doble carne, pepinos",
+    "precio": 12500,
+    "categoria": "Burgers",
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796664695/hdsjxwggtrhikw6eldao.webp",
+    "destacado": false,
+       "badge_nuevo": "¡probalo hoy!"
+  },
   {
     "nombre": "American simple",
     "descripcion": "Pan, mayonesa, carne, cheddar, cebolla caramelizada, bacon, lechuga",
-    "precio": 10500,
+    "precio": 11000,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375253/u676h7nh4dzokypxengm.webp",
-    "destacado": false,
-      "disponible": true
-   
+    "destacado": false
   },
   {
     "nombre": "American doble",
     "descripcion": "Pan, mayonesa, doble carne, doble cheddar, cebolla caramelizada, bacon, lechuga",
-    "precio": 12500,
+    "precio": 13000,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375253/u676h7nh4dzokypxengm.webp",
-    "destacado": false,
-      "disponible": true
-  
+    "destacado": false
   },
  
   {
@@ -45,9 +79,7 @@
     "precio": 10500,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375445/nvantenumshyeqd2b4um.webp",
-    "destacado": false,
-      "disponible": true
-  
+    "destacado": false
   },
   {
     "nombre": "Berlín doble",
@@ -55,29 +87,25 @@
     "precio": 12500,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375445/nvantenumshyeqd2b4um.webp",
-    "destacado": false,
-      "disponible": true
-    
+    "destacado": false
   },
   {
     "nombre": "Blue simple",
     "descripcion": "Pan, carne, cheddar, mermelada de bacon, roquefort",
-    "precio": 10500,
+    "precio": 11000,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1772409294/v87b4kjgyhqdhdrnz0dx.webp",
     "destacado": false,
     "disponible": true
-
   },
   {
     "nombre": "Blue doble",
     "descripcion": "Pan, doble carne, doble cheddar, mermelada de bacon, roquefort",
-    "precio": 12500,
+    "precio": 13000,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1772409351/whicmrbilcfqzstu2hqn.webp",
     "destacado": false,
     "disponible": true
-   
   },
   {
     "nombre": "Boom",
@@ -87,48 +115,26 @@
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1779414526/zm076qsfzpiaug5grbez.webp",
     "destacado": false,
     "disponible": true
- 
   },
   {
     "nombre": "Cheese simple",
     "descripcion": "Pan, mayonesa, carne, cheddar.",
-    "precio": 9500,
+    "precio": 10000,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375692/brqisevanmuk6epxxvqc.webp",
-    "destacado": false,
-      "disponible": true
-  
+    "destacado": false
   },
   {
     "nombre": "Cheese doble",
     "descripcion": "Pan, mayonesa, doble carne, doble cheddar.",
-    "precio": 11500,
+    "precio": 12000,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375692/brqisevanmuk6epxxvqc.webp",
-    "destacado": false,
-      "disponible": true
-  
+    "destacado": false
   },
 
- 
-  {
-    "nombre": "Clasica simple",
-    "descripcion": "Pan, mayonesa, lechuga, tomate, carne, cheddar.",
-    "precio": 10300,
-    "categoria": "Burgers",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375378/rzm2mvsvlpygjxrahg5y.webp",
-    "destacado": false,
-     "disponible": true
-  },
-  {
-    "nombre": "Clasica doble",
-    "descripcion": "Pan, mayonesa, lechuga, tomate, doble carne, doble cheddar.",
-    "precio": 12300,
-    "categoria": "Burgers",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375378/rzm2mvsvlpygjxrahg5y.webp",
-    "destacado": false,
-    "disponible": true
-  },
+
+
 
   {
     "nombre": "Criolla Simple",
@@ -137,8 +143,7 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1782438390/r504unwlnauw1vmhpnlc.webp",
     "destacado": false,
-    "disponible": false
-
+    "disponible": true
   },
   {
     "nombre": "Criolla Doble",
@@ -147,7 +152,7 @@
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/w_600,q_auto,f_auto/v1782438390/r504unwlnauw1vmhpnlc.webp",
     "destacado": false,
-    "disponible": false
+    "disponible": true
   },
   
 
@@ -178,9 +183,10 @@
     "precio": 14500,
     "categoria": "Burgers",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771375550/dnscdxhybleudjhrlyvp.webp",
-    "destacado": false,
-    "disponible": true
+    "destacado": false
   },
+  
+
   {
     "nombre": "Balde de Minis",
     "descripcion": "Balde de 8 mini burgers de pan, carne y chedar, papas fritas y un toping de aderezo.",
@@ -199,26 +205,28 @@
     "destacado": false
   },
  
- 
+
   {
     "nombre": "Pollo frito 12 piezas",
     "descripcion": "Doce piezas de pollo frito, un toping de mayonesa, un toping de ketchup y papas.",
     "precio": 34000,
     "categoria": "Para compartir",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771976003/tosl2skyxt3rpuyaa1ux.webp",
-    "destacado": false
+    "destacado": false,
+    "disponible": false
   },
   {
     "nombre": "Pollo frito 3 piezas",
-    "descripcion": "Tres piezas de pollo frito, un toping de mayonesa y papas.",
+    "descripcion": "Tres piezas de pollo frito bañadas en jalea, un toping de mayonesa y papas.",
     "precio": 10000,
     "categoria": "Para compartir",
-    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771976155/zt6hczmheivsgi3zfe23.webp",
-    "destacado": false
+    "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796663487/ijp5kwyzb3z2nnvg04so.webp",
+    "destacado": false,
+      "badge_nuevo": "¡probalo hoy!"
   },
   {
     "nombre": "Pollo frito 6 piezas",
-    "descripcion": "Seis piezas de pollo frito, un toping de mayonesa, un toping de ketchup y papas.",
+    "descripcion": "Seis piezas de pollo frito bañadas en jalea, un toping de mayonesa, un toping de ketchup y papas.",
     "precio": 18000,
     "categoria": "Para compartir",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1771976291/knpcoozaipyfva8s4bko.webp",
@@ -239,7 +247,7 @@
     "categoria": "Papas",
     "imagen": "https://res.cloudinary.com/dloroyhev/image/upload/v1796515454/fzrit5fhabiyq5dfizou.webp",
     "destacado": false,
-    "disponible": true
+    "disponible": false
   },
   {
     "nombre": "Papas cheddar",
@@ -288,7 +296,7 @@
     "categoria": "Papas",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1796521962/skjjef3qaa26jgs15n4c.webp",
     "destacado": false,
-    "disponible": true
+    "disponible": false
   },
   {
     "nombre": "Salchipapa",
