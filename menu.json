@@ -1,6 +1,6 @@
 [
    {
-    "nombre": "Hamburguesas con pileta de crema",
+    "nombre": "Tasty Crema",
     "descripcion": "Pan, doble carne, doble cheddar, lechuga, tomate, pileta de crema y papas fritas",
     "precio": 15500,
     "categoria": "Burgers",
@@ -11,7 +11,7 @@
   },
   
  {
-    "nombre": "Hamburguesas con pileta de cheddar",
+    "nombre": "Tasty Cheddar",
     "descripcion": "Pan, doble carne, doble cheddar, pileta de cheddar, papas fritas y lluvia de bacon",
     "precio": 15500,
     "categoria": "Burgers",
