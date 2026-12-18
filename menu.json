@@ -196,7 +196,7 @@
     "categoria": "Para compartir",
     "imagen": "https://res.cloudinary.com/dl2tftoum/image/upload/v1792796356/ugbfwfqwj3dn1ynjjkpa.webp",
     "destacado": false,
-    "disponible": true
+    "disponible": false
   },
   {
     "nombre": "Miniburgers",
